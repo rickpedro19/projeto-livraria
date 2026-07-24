@@ -14,7 +14,7 @@ import { ApiBearerAuth } from '@nestjs/swagger';
 import { AuthGuard } from 'src/guards/auth.guard';
 import { ProductRepository } from './repositories/product.repository';
 
-@Controller('products')
+@Controller('Products')
 export class ProdutosController {
   constructor(private readonly productRepository: ProductRepository) {}
 
